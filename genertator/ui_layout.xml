@@ -1,0 +1,8 @@
+<vova_suite>
+    <window id="main" title="Универсальное Меню" width="400" height="500">
+        <button text="🔢 Числа" module="random_gen" class="RandomGeneratorApp" />
+        <button text="📝 Слова" module="word_gen" class="WordGeneratorApp" />
+        <button text="💡 Мудрость" module="Mydrosti" class="WisdomApp" />
+        <button text="🔑 Пароли" module="password-generate" class="PasswordApp" />
+    </window>
+</vova_suite>
